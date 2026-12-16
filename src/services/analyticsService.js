@@ -10,6 +10,12 @@ export const getFootfall = async (payload) => {
   return response.data;
 };
 
+export const getOccupancy = (payload) =>
+  api.post("/analytics/occupancy", payload);
+
+export const getDemographics = (payload) =>
+  api.post("/analytics/demographics", payload);
+
 // Sites APIs
 export const getSites = () => api.get("/sites");
 
