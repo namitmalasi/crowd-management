@@ -1,17 +1,11 @@
-function MetricCard({ title, value, subtitle, icon: Icon, color }) {
+function MetricCard({ title, value, subtitle }) {
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-      <div className="flex items-center justify-between">
-        <p className="text-sm font-medium text-slate-500">{title}</p>
+    <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
+      <p className="text-sm font-medium text-gray-500">{title}</p>
 
-        <div className={`rounded-lg p-3 ${color}`}>
-          <Icon size={21} />
-        </div>
-      </div>
+      <h2 className="mt-3 text-3xl font-bold text-gray-900">{value}</h2>
 
-      <h3 className="mt-5 text-3xl font-bold text-slate-900">{value}</h3>
-
-      <p className="mt-2 text-xs text-slate-500">{subtitle}</p>
+      <p className="mt-2 text-sm text-gray-500">{subtitle}</p>
     </div>
   );
 }
