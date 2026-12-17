@@ -16,6 +16,9 @@ export const getOccupancy = (payload) =>
 export const getDemographics = (payload) =>
   api.post("/analytics/demographics", payload);
 
+export const getEntryExit = (payload) =>
+  api.post("/analytics/entry-exit", payload);
+
 // Sites APIs
 export const getSites = () => api.get("/sites");
 
